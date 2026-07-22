@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Weberian Economy — Kimball Weeks</title>
+  <meta name="description" content="A county-level study of whether long-run institutional persistence — churches that endured across generations — predicts modern entrepreneurship in the United States." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../style.css?v=4" />
+</head>
+<body>
+
+  <nav class="nav nav-alpine" id="nav">
+    <div class="nav-inner">
+      <a href="../index.html" class="nav-logo">KW<span class="logo-dot">.</span></a>
+      <a href="mailto:kimball.week@gmail.com" class="nav-cta">Get in touch</a>
+    </div>
+  </nav>
+
+  <header class="case-hero">
+    <canvas class="topo-strip" aria-hidden="true"></canvas>
+    <div class="container">
+      <div class="case-hero-inner">
+        <a href="../index.html#work" class="case-back">← All work</a>
+        <span class="section-index">Economic History · Applied Micro</span>
+        <h1>The Weberian Economy</h1>
+        <p class="case-lede">
+          Agglomeration theory says new firms cluster where people and money
+          already are. Yet some small, slow-growing counties keep outperforming
+          out of their demographic weight class.
+        </p>
+      </div>
+    </div>
+    <div class="grain-layer" aria-hidden="true"></div>
+  </header>
+
+  <main class="case-main">
+    <div class="container">
+      <dl class="case-meta">
+        <div><dt>Year</dt><dd>2026</dd></div>
+        <div><dt>Stack</dt><dd>Python</dd></div>
+        <div><dt>Data</dt><dd>County panel, 1890 – 2022</dd></div>
+        <div><dt>Status</dt><dd>Manuscript complete · presented at WEAI 2026</dd></div>
+      </dl>
+
+      <div class="case-visual" data-viz="weberian"><canvas></canvas></div>
+
+      <section class="case-section reveal">
+        <h2>The question</h2>
+        <p>
+          Following a Weberian view, counties where churches remained
+          continuously active across the twentieth century accumulated
+          the human capital, trust, and civic infrastructure that
+          entrepreneurship runs on. How does that long institutional memory show up
+          in the data — do counties whose institutions endured start
+          more businesses today?
+        </p>
+      </section>
+
+      <section class="case-section reveal">
+        <h2>The finding</h2>
+        <p>
+          Among U.S. counties that look alike today in size, income, and
+          educational history, those whose religious institutions persisted
+          across generations generate roughly <strong>5.7% more new business
+          establishments per capita</strong> in 2022. The effect runs partly
+          through human capital — and it is not explained by how many churches
+          a county had in 1890. Continuity matters more than initial conditions.
+        </p>
+      </section>
+
+      <section class="case-section reveal">
+        <h2>Inside the repo</h2>
+        <ul>
+          <li><strong>A church persistence index</strong> — congregation counts across 1890, 1990, 2010, and 2020, turned into robust z-scores and weighted by how well each decade's rankings agree with the others, so noisy years count less.</li>
+          <li><strong>One notebook per result</strong> — baseline, the education channel, and education-on-firms, numbered in reading order and fully reproducible from the shipped county panel.</li>
+          <li><strong>A documented dataset</strong> — the cleaned county panel with a full variable dictionary: churches, income, education, firms, population.</li>
+          <li><strong>The manuscript</strong> — the complete paper, from the index construction to the robustness checks.</li>
+        </ul>
+      </section>
+
+      <div class="case-cta reveal">
+        <a href="../assets/weberian-economy-paper.pdf" target="_blank" rel="noopener" class="btn btn-primary magnetic">Read the paper (PDF) →</a>
+        <a href="https://github.com/kimballw1/Weberian-Economy" target="_blank" rel="noopener" class="btn btn-ghost magnetic">View the repository →</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <canvas class="topo-strip" aria-hidden="true"></canvas>
+    <div class="container footer-inner">
+      <h2 class="footer-title reveal">Let's talk<span class="logo-dot">.</span></h2>
+      <a href="mailto:kimball.week@gmail.com" class="footer-mail reveal delay-1">kimball.week@gmail.com</a>
+      <div class="footer-links reveal delay-2">
+        <a href="../index.html#work">All work</a>
+        <a href="../index.html">Home</a>
+      </div>
+      <p class="footer-fine">© 2026 Kimball Weeks · Set in Fraunces.</p>
+    </div>
+    <div class="grain-layer" aria-hidden="true"></div>
+  </footer>
+
+  <script src="../main.js?v=4"></script>
+</body>
+</html>

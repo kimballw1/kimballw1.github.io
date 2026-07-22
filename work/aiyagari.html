@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aiyagari Model — Kimball Weeks</title>
+  <meta name="description" content="A research-grade Julia replication of Aiyagari (1994): incomplete markets, precautionary savings, and the wealth distribution." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../style.css?v=4" />
+</head>
+<body>
+
+  <nav class="nav nav-alpine" id="nav">
+    <div class="nav-inner">
+      <a href="../index.html" class="nav-logo">KW<span class="logo-dot">.</span></a>
+      <a href="mailto:kimball.week@gmail.com" class="nav-cta">Get in touch</a>
+    </div>
+  </nav>
+
+  <header class="case-hero">
+    <canvas class="topo-strip" aria-hidden="true"></canvas>
+    <div class="container">
+      <div class="case-hero-inner">
+        <a href="../index.html#work" class="case-back">← All work</a>
+        <span class="section-index">Heterogeneous Agents</span>
+        <h1>The Aiyagari Model</h1>
+        <p class="case-lede">
+          If you take away perfect insurance and give people bad years they can't hedge,
+          and the whole economy will change shape: households over save out of caution,
+          the interest rate falls below the classic benchmark, and wealth piles up
+          unevenly. I solve this economy from scratch.
+        </p>
+      </div>
+    </div>
+    <div class="grain-layer" aria-hidden="true"></div>
+  </header>
+
+  <main class="case-main">
+    <div class="container">
+      <dl class="case-meta">
+        <div><dt>Year</dt><dd>2025 – 2026</dd></div>
+        <div><dt>Stack</dt><dd>Julia</dd></div>
+        <div><dt>Method</dt><dd>VFI · stationary distributions · GE root-finding</dd></div>
+        <div><dt>Status</dt><dd>Complete</dd></div>
+      </dl>
+
+      <div class="case-visual" data-viz="aiyagari"><canvas></canvas></div>
+
+      <section class="case-section reveal">
+        <h2>The question</h2>
+        <p>
+          In a frictionless world the interest rate is pinned down by patience alone:
+          r = 1/β − 1, about 4.2% at standard calibrations. Aiyagari (1994) asks what
+          happens when households face uninsurable income risk and a borrowing
+          constraint — and shows the answer is an economy with too much capital,
+          a lower interest rate, and a realistic wealth distribution.
+        </p>
+      </section>
+
+      <section class="case-section reveal">
+        <h2>The approach</h2>
+        <p>
+          Households solve a dynamic savings problem by value function iteration.
+          Their decision rules induce a Markov chain over (assets, income), whose
+          stationary distribution is found by forward iteration. A root-find over
+          the interest rate then clears the capital market — the rate at which
+          precautionary savings exactly equal the capital firms demand.
+          At the baseline calibration the equilibrium rate lands at 2.52%,
+          well below the representative-agent benchmark.
+        </p>
+      </section>
+
+      <section class="case-section reveal">
+        <h2>Inside the repo</h2>
+        <ul>
+          <li><strong>Full general equilibrium</strong> — household problem, firm problem, and market clearing solved jointly, not just a partial-equilibrium decision rule.</li>
+          <li><strong>Both borrowing limits</strong> — Aiyagari's natural limit (−w·e_min/r) and an ad-hoc no-borrowing bound, with a discussion of how each reshapes the wealth distribution.</li>
+          <li><strong>Distributional output</strong> — the stationary wealth distribution, Lorenz curve, and Gini at the baseline.</li>
+        </ul>
+      </section>
+
+      <div class="case-cta reveal">
+        <a href="https://github.com/kimballw1/model-replication/tree/main/Aiyagari%281984%29" target="_blank" rel="noopener" class="btn btn-primary magnetic">View the repository →</a>
+        <span class="note"></span>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <canvas class="topo-strip" aria-hidden="true"></canvas>
+    <div class="container footer-inner">
+      <h2 class="footer-title reveal">Let's talk<span class="logo-dot">.</span></h2>
+      <a href="mailto:kimball.week@gmail.com" class="footer-mail reveal delay-1">kimball.week@gmail.com</a>
+      <div class="footer-links reveal delay-2">
+        <a href="../index.html#work">All work</a>
+        <a href="../index.html">Home</a>
+      </div>
+      <p class="footer-fine">© 2026 Kimball Weeks · Set in Fraunces.</p>
+    </div>
+    <div class="grain-layer" aria-hidden="true"></div>
+  </footer>
+
+  <script src="../main.js?v=4"></script>
+</body>
+</html>

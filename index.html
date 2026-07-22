@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kimball Weeks — Portfolio</title>
+  <meta name="description" content="Kimball Weeks — economics, computation, and quantitative research." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css?v=4" />
+</head>
+<body>
+
+  <!-- Scroll progress -->
+  <div class="progress-bar" id="progressBar"></div>
+
+  <!-- Navigation -->
+  <nav class="nav nav-alpine" id="nav">
+    <div class="nav-inner">
+      <a href="#top" class="nav-logo">KW<span class="logo-dot">.</span></a>
+      <div class="nav-links">
+        <a href="#work">Work</a>
+        <a href="#field">Field</a>
+        <a href="#about">About</a>
+        <a href="#resume">Résumé</a>
+        <a href="#recently">Recently</a>
+      </div>
+      <a href="mailto:kimball.week@gmail.com" class="nav-cta">Get in touch</a>
+    </div>
+  </nav>
+
+  <!-- ============ HERO ============ -->
+  <header class="hero" id="top">
+    <canvas id="heroCanvas" aria-hidden="true"></canvas>
+    <div class="hero-content">
+      <div class="hero-rule" aria-hidden="true"></div>
+      <p class="hero-eyebrow">Economics · Computation · Design</p>
+      <h1 class="hero-title">
+        <span class="line"><span class="word">Kimball</span></span>
+        <span class="line"><span class="word accent">Weeks</span></span>
+      </h1>
+      <p class="hero-sub reveal delay-2">
+        I'm a student currently at the University of Oregon studying Economics and Math
+      </p>
+      <div class="hero-actions reveal delay-3">
+        <a href="#work" class="btn btn-primary magnetic">Selected work</a>
+        <a href="mailto:kimball.week@gmail.com" class="btn btn-ghost magnetic">Get in touch</a>
+      </div>
+    </div>
+    <div class="hero-pano reveal delay-3" aria-hidden="true">
+      <div class="pano-drift" id="panoDrift">
+        <img src="assets/sierra-pano.jpg" alt="" />
+      </div>
+      <div class="pano-light"></div>
+    </div>
+    <span class="hero-note" aria-hidden="true">Click the sky to reseed</span>
+    <span class="hero-caption" aria-hidden="true">"The Range of Light" — John Muir</span>
+    <div class="hero-grain" aria-hidden="true"></div>
+    <div class="hero-scroll-hint" aria-hidden="true">
+      <span></span>
+    </div>
+  </header>
+
+  <!-- ============ MARQUEE ============ -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Dynamic Programming</span><i>·</i>
+      <span>Heterogeneous Agents</span><i>·</i>
+      <span>Structural Estimation</span><i>·</i>
+      <span>Julia</span><i>·</i>
+      <span>Python</span><i>·</i>
+      <span>Stata</span><i>·</i>
+      <span>R</span><i>·</i>
+      <span>Dynamic Programming</span><i>·</i>
+      <span>Heterogeneous Agents</span><i>·</i>
+      <span>Structural Estimation</span><i>·</i>
+      <span>Data Analysis</span><i>·</i>
+      <span>Welfare Analysis</span><i>·</i>
+      <span>Field Research</span><i>·</i>
+      <span>Value Function Iteration</span><i>·</i>
+    </div>
+  </div>
+
+  <!-- ============ WORK ============ -->
+  <section class="section" id="work">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-index">01</span>
+        <h2>Selected Work</h2>
+        <p class="section-lede">
+          My most noteworthy computational projects, written in either Python, Julia, or Stata.
+          Each one solves a relevant economics problem with a readable repo.
+        </p>
+      </div>
+
+      <div class="work-grid">
+        <article class="card reveal">
+          <div class="card-visual" data-viz="aiyagari"><canvas></canvas></div>
+          <div class="card-body">
+            <span class="card-tag">Heterogeneous Agents</span>
+            <h3>Aiyagari Model</h3>
+            <p>Incomplete-markets economy with idiosyncratic income risk. Solves the stationary equilibrium and the wealth distribution it generates.</p>
+            <a class="card-link" href="work/aiyagari.html" aria-label="Aiyagari case study">Explore the project <span class="arrow">→</span></a>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-visual" data-viz="me"><canvas></canvas></div>
+          <div class="card-body">
+            <span class="card-tag">Field Research · M&amp;E</span>
+            <h3>Savings Groups — Malawi &amp; Uganda</h3>
+            <p>Monitoring and evaluation of village savings groups across two countries</p>
+            <a class="card-link" href="work/savings-groups.html" aria-label="Savings groups case study">Explore the project <span class="arrow">→</span></a>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-visual" data-viz="aci"><canvas></canvas></div>
+          <div class="card-body">
+            <span class="card-tag">Financial Markets</span>
+            <h3>Absorptive Capacity Index</h3>
+            <p>How close is the market to its event horizon? A three-layer fragility index built from high-frequency S&amp;P data — effective dimensionality, order-book liquidity, and the tipping boundary.</p>
+            <a class="card-link" href="work/aci.html" aria-label="ACI case study">Explore the project <span class="arrow">→</span></a>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-visual" data-viz="weberian"><canvas></canvas></div>
+          <div class="card-body">
+            <span class="card-tag">Economic History · Paper</span>
+            <h3>The Weberian Economy</h3>
+            <p>Do institutions that endure seed entrepreneurship? A county-level study of U.S. church persistence, 1890–2020. Counties whose religious institutions persisted across generations generate roughly 5.7% more new businesses per capita today.</p>
+            <a class="card-link" href="work/weberian-economy.html" aria-label="Weberian Economy case study">Explore the project <span class="arrow">→</span></a>
+          </div>
+        </article>
+
+        <article class="card reveal card-wide">
+          <div class="card-visual" data-viz="thesis"><canvas></canvas></div>
+          <div class="card-body">
+            <span class="card-tag">Undergraduate Thesis · In Progress</span>
+            <h3>Anti-Insurance</h3>
+            <p>The welfare economics of legalized sports betting. A lifecycle model in which households hold a checking account and a 401(k) — and may stake money on a bet they wrongly believe is fair — asks who pays for legalization by age, how much of the cost is destroyed insurance, and what a parlay habit at 21 costs at retirement.</p>
+            <a class="card-link" href="work/thesis.html" aria-label="Thesis case study">Where it stands <span class="arrow">→</span></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FIELD (generative art) ============ -->
+  <section class="section section-paper" id="field">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-index">02</span>
+        <h2>Ten Thousand Random Walks</h2>
+        <p class="section-lede">
+          Everything I study reduces to agents moving through uncertainty.
+          This is what that looks like — a field of stochastic paths. Click anywhere to reseed the economy.
+        </p>
+      </div>
+      <div class="field-frame reveal">
+        <canvas id="fieldCanvas"></canvas>
+        <div class="field-hud" aria-hidden="true">
+          <span id="fieldCount">—</span>
+          <span class="field-hint">click to reseed</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-index">03</span>
+        <h2>About</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-photo reveal">
+          <img src="assets/about-speaking.jpg" alt="Kimball Weeks presenting at an economics conference" />
+          <div class="photo-caption">Presenting at the Western Economic Association International conference, 2026.</div>
+        </div>
+        <div class="about-text reveal delay-1">
+          <p class="about-lead">
+            I'm an economics student who thinks the most interesting questions
+            are about how we can describe the world with math.
+          </p>
+          <p>
+            Most of my work starts with a question about people — why they stay
+            unemployed longer than they should, why countries default when they
+            could repay, why wealth piles up the way it does — and finishes with a
+            model you can run. 
+          </p>
+          <p>
+            Outside of academics I love the gym, reading books, and am a huge fan of staying healthy and escaping doom scrolling. You'll frequently find me backpacking
+            or signing up for a random half marathon.
+          </p>
+          <div class="about-stats">
+            <div class="stat"><span class="stat-num" data-count="5">0</span><span class="stat-label">models built from scratch</span></div>
+            <div class="stat"><span class="stat-num" data-count="1">0</span><span class="stat-label">thesis in progress</span></div>
+            <div class="stat"><span class="stat-num" data-count="10000">0</span><span class="stat-label">random walks upstairs</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ RESUME ============ -->
+  <section class="section section-tint" id="resume">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-index">04</span>
+        <h2>Résumé</h2>
+        <p class="section-lede">The short version. The long version is a PDF away.</p>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-marker"></div>
+          <div class="timeline-date">2025 — Now</div>
+          <div class="timeline-body">
+            <h3>Development Economics Research Assistant — University of Oregon</h3>
+            <p>Research assistant to Dr. Alfredo Burlando. Built and maintain the canonical Stata cleaning-and-harmonization pipeline for a randomized controlled trial spanning 312 village savings groups in Malawi and Uganda, and led a full data-quality audit of the treatment-arm assignments.</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-marker"></div>
+          <div class="timeline-date">2026 — Now</div>
+          <div class="timeline-body">
+            <h3>Undergraduate Honors Thesis — The Welfare Cost of Sports Betting</h3>
+            <p>Building a lifecycle two-asset heterogeneous-agent model of legalized online sports betting, calibrated to public betting and wealth data, to measure who pays by age and split the loss into efficiency, insurance, and redistribution.</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-marker"></div>
+          <div class="timeline-date">2025 — Now</div>
+          <div class="timeline-body">
+            <h3>Religious Institutional Persistence &amp; Entrepreneurship</h3>
+            <p>Independent research, manuscript in preparation — a county-level panel from NHGIS and Census Business Dynamics data tracking 200 years of church presence, linking institutional persistence to local entrepreneurship. Presented at the WEAI annual conference, 2026.</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-marker"></div>
+          <div class="timeline-date">2025 — Now</div>
+          <div class="timeline-body">
+            <h3>Educational Executive — Oregon Quant Group</h3>
+            <p>Designed the club's ten-theme quantitative-research curriculum, pairing beginner replications of known empirical results with open club-level extensions. Teach workshops on Python, R, Stata, causal inference, and financial-data applications.</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-marker"></div>
+          <div class="timeline-date">2025 — 2026</div>
+          <div class="timeline-body">
+            <h3>Projects — Replications &amp; Market Fragility</h3>
+            <p>Replicated five canonical dynamic models in Julia — Aiyagari, McCall, Rust, Kydland–Prescott RBC, and Arellano sovereign default — each self-contained with code, figures, and a written walkthrough. Separately, built the Absorptive Capacity Index from S&amp;P intraday data: an early-warning model that flags elevated crash risk with 73% accuracy versus 63% for the VIX alone.</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-marker"></div>
+          <div class="timeline-date">Education</div>
+          <div class="timeline-body">
+            <h3>B.S. Economics &amp; Mathematics — University of Oregon</h3>
+            <p>Expected 2028 · GPA 4.13. SURF Fellowship ($5,000), Mini CURE Grant, Summit Academic Scholarship, Dean's List six semesters. Coursework spans stochastic processes, econometrics, computational economics, and game theory.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="resume-cta reveal">
+        <a href="assets/kimball-weeks-resume.pdf?v=2" download="Kimball-Weeks-Resume.pdf" class="btn btn-primary magnetic">Download full résumé (PDF)</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ RECENTLY ============ -->
+  <section class="section" id="recently">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-index">05</span>
+        <h2>Recently</h2>
+        <p class="section-lede">Life outside the terminal. Scroll sideways.</p>
+      </div>
+    </div>
+    <div class="gallery" id="gallery">
+      <div class="gallery-track">
+        <figure class="gallery-item reveal">
+          <img src="assets/weai.jpg" alt="Award ceremony at the WEAI conference" />
+          <figcaption><strong>WEAI Annual Conference</strong><span>Certificate of achievement · 2026</span></figcaption>
+        </figure>
+        <figure class="gallery-item reveal">
+          <img src="assets/helvetia.jpg" alt="Post-race with a half marathon medal" />
+          <figcaption><strong>Helvetia Half Marathon</strong><span>Hillsboro, Oregon</span></figcaption>
+        </figure>
+        <figure class="gallery-item reveal">
+          <img src="assets/rainier.jpg" alt="Trail running through an alpine meadow below a glaciated peak" />
+          <figcaption><strong>Backpacking trip</strong><span>Mount Rainier, Washington</span></figcaption>
+        </figure>
+        <figure class="gallery-item reveal">
+          <img src="assets/fireworks.jpg" alt="Fireworks over the fair" />
+          <figcaption><strong>4th of July</strong><span>July 2026</span></figcaption>
+        </figure>
+        <figure class="gallery-item reveal">
+          <img src="assets/mirror.jpg" alt="Mirror photo at home" />
+          <figcaption><strong>Sunday, no plans</strong><span>Home</span></figcaption>
+        </figure>
+        <figure class="gallery-item reveal">
+          <img src="assets/sunset.jpg" alt="Sunset over a mountain valley" />
+          <figcaption><strong>Montana road trip</strong><span>Summer 2026</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer footer-bookend">
+    <canvas class="topo-strip" aria-hidden="true"></canvas>
+    <div class="container footer-inner">
+      <h2 class="footer-title reveal">Let's talk<span class="logo-dot">.</span></h2>
+      <a href="mailto:kimball.week@gmail.com" class="footer-mail reveal delay-1">kimball.week@gmail.com</a>
+      <div class="footer-links reveal delay-2">
+        <a href="https://github.com/kimballw1" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/kimball-weeks-132a242a9/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="#top">Back to top ↑</a>
+      </div>
+      <p class="footer-fine">© 2026 Kimball Weeks · Set in Fraunces.</p>
+    </div>
+    <div class="footer-pano" aria-hidden="true">
+      <img src="assets/sierra-pano.jpg" alt="" />
+    </div>
+    <div class="grain-layer" aria-hidden="true"></div>
+  </footer>
+
+  <script src="main.js?v=4"></script>
+</body>
+</html>
